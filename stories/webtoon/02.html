@@ -1,0 +1,311 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fffcf7"><title>階段はのぼれるのに、おりるのが怖い。 ｜ ゲンと、いっぽずつ。第2話 ｜ HugMap Stories</title><style>:root{--cover-paper:#F9E2E8;--recap-paper:#FCF1F4}
+:root{--ink:#594337;--paper:#fffcf7;--orange:#c95228;--muted:#856d60;--column:680px;--bar:56px;color:var(--ink);background:#eeeae5;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body,h1,h2,figure,p{margin:0}
+.phrase{display:inline-block;max-width:100%;vertical-align:top;text-wrap:wrap}
+body{font-family:"Hiragino Maru Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;font-weight:500;line-break:strict}
+a,button{font:inherit;color:inherit}
+a{text-decoration-thickness:1px;text-underline-offset:.34em}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #eb8f50;outline-offset:4px}
+header,main{max-width:var(--column);margin:auto;background:var(--paper)}
+main{padding-top:var(--bar)}
+header{position:fixed;top:0;left:0;right:0;height:var(--bar);z-index:4;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(15px,5vw,42px);border-bottom:1px solid #ede5db;background:#fffcf7f5}
+.brand{text-decoration:none;font-weight:800;font-size:17px;letter-spacing:.02em}
+.brand span{font-weight:500;font-size:.8em}
+#count{font-size:12px;letter-spacing:.08em;color:var(--muted);font-variant-numeric:tabular-nums}
+button{background:none;border:0;cursor:pointer;font-size:12px;padding:10px 0}
+button b{color:var(--orange);font-size:1.25em;margin-right:6px}
+.panel{scroll-margin-top:var(--bar);padding:clamp(32px,6svh,64px) clamp(20px,6.8vw,76px) 60px;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;min-height:clamp(500px,calc(94svh - var(--bar)),830px);background:var(--paper)}
+.panel.quiet{background:#faf7f8}
+.frame{width:100%;max-width:482px;container-type:inline-size}
+h1,h2{letter-spacing:.02em;font-weight:650;line-height:1.47}
+h1{font-size:clamp(24px,8.6cqi,42px);line-height:1.38}
+h1 span{display:block;font-size:1.23em}
+h1 br{display:none}
+h2{font-size:clamp(22px,7cqi,31px)}
+h1 span,h2 span,.kicker{color:var(--orange)}
+.kicker{font-size:clamp(12px,3.6cqi,16px);letter-spacing:.08em;margin-bottom:18px}
+.lead,.beat{text-wrap:balance;line-height:1.7}
+.lead{margin-top:18px;font-size:clamp(17px,5.35cqi,24px)}
+.beat{margin-top:clamp(18px,5.5cqi,28px);font-size:clamp(16px,4.9cqi,22px);color:#674e41}
+/* The answer to the cover question carries the same weight as the handoff. */
+#scene-8 .beat{font-size:clamp(22px,6.9cqi,32px);line-height:1.5;font-weight:650;color:var(--ink)}
+.art{width:min(100%,var(--width));margin:0 auto;position:relative;isolation:isolate}
+.art img{display:block;height:auto;width:100%}
+.heading+.art,.lead+.art,h2+.art{margin-top:clamp(19px,6cqi,36px)}
+#cover,#afterword,.beat{text-align:center}
+#cover{background:var(--cover-paper);min-height:min(880px,calc(100svh - var(--bar)))}
+#cover .kicker{color:var(--muted)}
+#cover .art{margin-top:22px}
+.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.next{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);color:#9b7963;padding:9px 23px;text-decoration:none;font-size:20px}
+.heading{display:grid;align-items:center;grid-template-columns:1fr auto;gap:8px}
+.heading h2{font-size:clamp(17px,6.45cqi,31px)}
+.point{text-align:center;font-size:clamp(14px,4.25cqi,20px);line-height:1.48;font-weight:600}
+.point b{display:flex;align-items:center;justify-content:center;gap:.18em;font-size:max(12px,.8em);letter-spacing:.03em;color:#bd4b23;margin-bottom:.36em}
+.point b::before{content:"";flex:none;width:2.84em;height:2.84em;background:center/contain no-repeat;margin-top:-.48em}
+.point strong{background:linear-gradient(transparent 70%,#ffe59e 70% 95%,transparent 95%);font-weight:inherit}
+.voice{position:relative;isolation:isolate;width:min(100%,var(--bw));margin-left:clamp(0px,var(--left),100% - min(100%,var(--bw)));font-weight:600;text-align:center;line-height:1.55;font-size:clamp(19px,6.25cqi,29px);padding:1em 1.45em;text-wrap:balance;--line:#ce8963;--fill:#fff}
+.voice svg{width:100%;height:100%;position:absolute;inset:0;overflow:visible;z-index:-1}
+.voice .tail{height:26px;width:42px;left:var(--anchor);top:calc(98% - 3px);transform:translateX(-50%) scaleX(var(--dir))}
+.voice.below .tail{top:auto;bottom:calc(98% - 3px);transform:translateX(-50%) scaleY(-1)}
+.voice.above{margin-bottom:clamp(16px,4cqi,21px)}
+.heading+.voice{margin-top:20px}
+.voice.below{margin-top:16px}
+.voice.thought{--fill:#fffcff;--line:#ab99b7;color:#675771;padding:1.35em 1.4em}
+.thought.above{margin-bottom:36px}
+.thought.below{margin-top:36px}
+.thought .tail{height:42px;top:97%}
+.thought.below .tail{bottom:97%}
+#scene-4 .voice{font-size:clamp(16px,5.42cqi,24px);width:100%;margin-inline:auto;padding:1.35em 1.14em}
+
+#afterword{background:var(--recap-paper);padding-bottom:40px}
+#afterword .beat{font-size:clamp(14px,4.32cqi,20px)}
+#afterword strong{display:block;margin-bottom:.5em}
+#afterword .art{margin-top:14px}
+#afterword .credit{font-size:13px;color:#795e4d;margin:26px auto 0}
+.store{display:inline-block;margin-top:25px;color:#a64321;font-size:15px}
+.editorial{line-height:1.95;padding:20px clamp(22px,7vw,78px) 56px;color:#6e594c;font-size:15px}
+.editorial p{margin:1em 0}
+.editorial summary{cursor:pointer;font-weight:600}
+.editorial details{border-bottom:1px solid #ebded3;padding-block:20px}
+.editorial ol{list-style:none;padding:0}
+.editorial li{margin:30px 0}
+.editorial h3{margin:0}
+.editorial li p{margin:.3em 0}
+.editorial .refs{font-size:13px}
+.editorial>a{display:inline-block;margin-top:28px}
+.large .panel .voice{width:100%}
+.large #scene-2 .tail,.large #scene-6 .tail{left:37%;transform:translateX(-50%)}
+
+.large #scene-7 .tail{left:16%}
+
+.large .panel .beat,.large .panel .lead{font-size:clamp(20px,5.95cqi,27px)}
+.large #scene-7 .thought,.large #scene-8 .beat{font-size:clamp(25px,7.65cqi,36px)}
+.large .point,.large .editorial{font-size:19px}
+.large .heading h2{font-size:26px}
+.large h2{font-size:clamp(26px,7.6cqi,36px)}
+
+@media(max-width:355px){.panel{padding-inline:16px}.brand{font-size:15px}button b{display:none}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+@media print{header,.next,.store,.editorial{display:none}.panel{break-inside:avoid;break-after:page}}
+/* Keep the illustration's soft edges inside the reading column. */
+.panel{overflow:clip;min-height:clamp(480px,calc(82svh - var(--bar)),790px)}
+.art{width:min(100%,calc(var(--width) * 1.07))}
+#cover .art{margin-top:26px}
+.voice.thought{padding-inline:1.28em;font-size:clamp(17px,5.55cqi,25px)}
+#scene-7 .thought{font-size:clamp(22px,6.9cqi,31px)}
+.large .panel .voice{font-size:clamp(22px,6.85cqi,32px);padding:1.32em 1.08em;margin-inline:auto}
+.large .panel .voice.thought{padding:1.55em 1.2em}
+.large #scene-4 .voice{font-size:clamp(20px,6.1cqi,28px);line-height:1.65;padding:1.65em 1.2em}
+html{overflow-anchor:none}
+.large .heading{grid-template-columns:1fr auto}
+@container (max-width:390px){
+ .large .heading h2{font-size:clamp(19px,6.65cqi,25px)}
+ .large .point{font-size:clamp(15px,4.8cqi,18px)}
+}
+@container (max-width:279px){.large .heading{grid-template-columns:1fr}}
+/* The two thoughts belong to opposite sides of the stairs. */
+#scene-3 .above{margin-left:auto;margin-right:0;margin-bottom:10px}
+#scene-3 .above .tail{transform:translateX(-50%) scaleX(-1);left:39%}
+#scene-3 .below{margin-left:0;margin-right:auto}
+.large #scene-3 .above .tail{left:60%}
+.large #scene-3 .below .tail{left:29%}
+#scene-5 .heading .tail{left:96%;top:35%;transform:translate(-26%,-50%) rotate(-90deg) scaleX(-1);width:2.1em;height:1.3em}
+/* Pair each tip with its spoken example. */
+:is(#scene-5,#scene-6,#scene-8) .heading{grid-template-columns:minmax(0,1fr) auto;gap:4cqi}
+.heading .voice.above{margin:0;width:100%;font-size:clamp(17px,5.75cqi,27px);padding:1em .7em}
+#scene-5 .heading .above{font-size:clamp(16px,5.5cqi,25px);padding:1.08em .7em}
+#scene-6 .heading .above{font-size:clamp(17px,5.93cqi,29px)}
+:is(#scene-5,#scene-6,#scene-8) .heading+.art{margin-top:30px}
+:is(#scene-5,#scene-6,#scene-8) .point{margin-inline:1cqi}
+.large :is(#scene-5,#scene-6,#scene-8) .heading .above{font-size:clamp(21px,6.2cqi,30px);padding:1em .68em}
+@container (max-width:405px){
+ .large :is(#scene-5,#scene-6,#scene-8) .heading{grid-template-columns:1fr;gap:16px}
+ .large :is(#scene-5,#scene-6,#scene-8) .point{grid-row:1;justify-self:end}
+ .large :is(#scene-6,#scene-8) .above .tail{left:34%}
+ .large #scene-5 .heading{gap:28px}
+ .large #scene-5 .heading .tail{left:70%;top:2%;transform:translate(-50%,-89%) scale(-1,-1)}
+}
+.recap-top{display:flex;align-items:center;justify-content:space-between;text-align:left}
+#afterword .recap-top .art{width:19cqi;margin:0 3cqi 0 0}
+#afterword .kicker{margin-bottom:9px}
+#afterword h2{line-height:1.36}
+#afterword h2 span{font-size:1.25em}
+.recap{margin:clamp(18px,6cqi,32px) 0 0;padding:0;list-style:decimal;list-style-position:outside;text-align:left}
+.recap li{margin:0 0 clamp(18px,6cqi,34px) 1.3em;padding-left:.22em;font-size:clamp(17px,5.65cqi,26px)}
+.recap li::marker{color:var(--orange);font-weight:700}
+.recap h3{font-size:inherit;line-height:1.6;font-weight:650;margin:0 0 6px;text-wrap:balance}
+#afterword .recap strong{display:inline;font-weight:inherit;background:linear-gradient(transparent 71%,#ffe59e 71% 96%,transparent 96%);white-space:nowrap}
+.recap p{color:#674e41;font-size:clamp(15px,4.95cqi,21px);line-height:1.66;letter-spacing:0;text-wrap:balance}
+.large .recap li{font-size:clamp(21px,6.35cqi,29px)}
+.large .recap p{font-size:clamp(19px,5.6cqi,25px)}
+#afterword .credit{margin-top:0}
+@container (max-width:319px){
+ .recap li{margin-left:1.14em;padding-left:.1em}
+ .recap p{letter-spacing:-.015em}
+ #scene-5 .heading .above{padding-inline:.55em}
+ .large .voice.thought{padding-inline:1em}
+}
+
+#afterword h2{font-size:clamp(21px,6.95cqi,31px)}
+.large #afterword h2{font-size:clamp(23px,7.6cqi,35px)}
+#scene-7 .thought{margin-inline:auto}
+#scene-5 .heading .tail{top:36%}
+@container(max-width:405px){.large #scene-5 .heading .tail{top:2%}}
+@container(max-width:320px){.large #scene-7 .thought{font-size:23px;padding-inline:.95em}}
+#afterword .recap-top .art{flex:0 0 18cqi}
+#afterword h2{font-size:clamp(17px,6.2cqi,29px);letter-spacing:0}
+.large #afterword h2{font-size:clamp(18px,6.45cqi,31px)}
+#afterword h2 span{font-size:1.35em}
+#afterword .recap h3{letter-spacing:0}
+#afterword .recap p{font-size:clamp(14px,4.64cqi,21px);letter-spacing:-.015em}
+.large #afterword .recap p{font-size:clamp(17px,5.55cqi,25px)}
+
+#scene-7 .beat{margin-top:9cqi;font-size:clamp(17px,5.1cqi,24px)}
+
+/* Tail positions follow the artwork even when type size changes. */
+#scene-2 .voice.above{margin-inline:0 auto}
+#scene-2 .voice.above .tail{left:calc(25cqi + 13px);transform:translateX(-50%)}
+#scene-3 .voice.above .tail{left:calc(100% - 38cqi - 6px)}
+#scene-3 .voice.below .tail{left:calc(24cqi + 7px)}
+#scene-4 .voice.above .tail{left:calc(29cqi + 12px)}
+#scene-6 .heading .voice.above .tail{left:calc(23cqi + 13px);transform:translateX(-50%)}
+#scene-8 .heading .voice.above .tail{left:calc(25cqi + 13px);transform:translateX(-50%)}
+
+@container (max-width:405px) {
+ .large #scene-5 .heading .point{position:relative;width:48cqi}
+ .large #scene-5 .heading .point b::before{position:absolute;bottom:0;left:-51px;width:48px;height:48px}
+ .large #scene-5 .heading .tail{left:calc(51cqi - 39px)}
+}
+
+.point b::before{background-image:url("art/02-0.webp")}</style><style>
+.story-nav{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:26px 6% max(42px,env(safe-area-inset-bottom));border-top:1px solid #eadfd5}
+.story-nav a{display:inline-flex;align-items:center;min-height:46px;font-size:16px;font-weight:700;text-decoration:none;color:#844123}
+.story-nav a:last-child{background:var(--cover-paper);border-radius:18px;padding:0 14px}
+.story-nav a:hover{text-decoration:underline}
+.large .story-nav a{font-size:19px}
+</style></head><body><header><a class="brand" href="./#ep02">‹ もくじ</a><span id="count">01 / 10</span><button id="toggle" aria-pressed="false"><b aria-hidden="true">あ</b><span>文字を大きく</span></button></header><main>
+<section class="panel" id="cover" data-step="0" aria-label="1ページ"><div class="frame">
+<p class="kicker">ゲンと、いっぽずつ。　第2話</p><h1>階段はのぼれるのに、<br><span>おりるのが怖い。</span></h1>
+<p class="lead">「だいじょうぶ」って、<br>何度も言ってた。</p>
+<figure class="art" style="--width:92.03cqi"><img src="art/02-1.webp" width="866" height="624" alt="ゲンが階段の下で見守る。最後の一段で立ち止まった子どもが、右手で手すりを握り、足元を見る。"></figure>
+</div>
+<a class="next" href="#scene-1" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-1" data-step="1" aria-label="2ページ"><div class="frame">
+<figure class="art" style="--width:99.78cqi"><img src="art/02-2.webp" width="918" height="711" alt="右上がりの階段を、子どもが手すりにつかまってのぼる。すぐ後ろでお母さんが見守る。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span><span class="phrase">行きは、</span><span class="phrase">きみの背中を見ながら</span><br><span class="phrase">いっしょに数えた。</span><span class="phrase">いち、に。</span></p>
+</div>
+<a class="next" href="#scene-2" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-2" data-step="2" aria-label="3ページ"><div class="frame">
+<p class="voice speech above" data-speaker="お母さん" style="--bw:10.50em;--left:0.0%;--anchor:49.0%;--dir:1" role="note" aria-label="お母さんの声。あと一段だよ。 だいじょうぶ。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 2 C82 2 99 12 99 49 C99 86 84 98 50 98 C17 98 1 88 1 50 C1 14 16 2 50 2 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 26" aria-hidden="true"><path d="M11 2 C11 10 7 17 4 23 Q22 16 31 2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" stroke-linejoin="round"/></svg>あと一段だよ。<br>だいじょうぶ。</p>
+<figure class="art" style="--width:98.71cqi"><img src="art/02-3.webp" width="954" height="514" alt="いちばん下の段に両足をそろえた子どもが、お母さんのほうに体を向けて、右手で手すりを握っている。正面でひざをついたお母さんが手を差し出す。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span><span class="phrase">帰りは、</span><span class="phrase">ここで足が止まる。</span></p>
+</div>
+<a class="next" href="#scene-3" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel quiet" id="scene-3" data-step="3" aria-label="4ページ"><div class="frame">
+<p class="voice thought above" data-speaker="子ども" style="--bw:9.50em;--left:37.9%;--anchor:48.0%;--dir:1" role="note" aria-label="子どもの心の声。……こわい。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M23 11 C30 0 41 0 49 6 C58 -1 72 1 77 11 C88 7 96 18 95 32 C102 42 100 60 94 66 C95 81 86 92 77 89 C70 100 57 101 49 94 C39 101 26 98 21 89 C12 91 4 80 6 65 C-1 58 0 40 5 34 C3 18 13 6 23 11 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 42" aria-hidden="true"><circle cx="27" cy="9" r="6" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/><circle cx="18" cy="24" r="4.2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/><circle cx="14" cy="36" r="2.5" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/></svg>……こわい。</p>
+<figure class="art" style="--width:83.19cqi"><img src="art/02-4.webp" width="985" height="627" alt="子どもは右手で手すりを握り、左手を下ろしたまま足元を見ている。お母さんはあごに手を当てて待っている。"></figure>
+<p class="voice thought below" data-speaker="お母さん" style="--bw:13.36em;--left:0.6%;--anchor:35.0%;--dir:1" role="note" aria-label="お母さんの心の声。抱っこしたほうが いいのかな。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M23 11 C30 0 41 0 49 6 C58 -1 72 1 77 11 C88 7 96 18 95 32 C102 42 100 60 94 66 C95 81 86 92 77 89 C70 100 57 101 49 94 C39 101 26 98 21 89 C12 91 4 80 6 65 C-1 58 0 40 5 34 C3 18 13 6 23 11 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 42" aria-hidden="true"><circle cx="27" cy="9" r="6" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/><circle cx="18" cy="24" r="4.2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/><circle cx="14" cy="36" r="2.5" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/></svg>抱っこしたほうが<br>いいのかな。</p>
+</div>
+<a class="next" href="#scene-4" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-4" data-step="4" aria-label="5ページ"><div class="frame">
+<p class="voice speech above" data-speaker="お母さん" style="--bw:19.67em;--left:0.0%;--anchor:35.0%;--dir:1" role="note" aria-label="お母さんの声。ねえ、ゲン。うちの子、 階段をおりるのが怖いみたい。 どう支えたらいい？"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 2 C82 2 99 12 99 49 C99 86 84 98 50 98 C17 98 1 88 1 50 C1 14 16 2 50 2 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 26" aria-hidden="true"><path d="M11 2 C11 10 7 17 4 23 Q22 16 31 2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" stroke-linejoin="round"/></svg>ねえ、ゲン。うちの子、<br><span class="phrase">階段をおりるのが</span><span class="phrase">怖いみたい。</span><br>どう支えたらいい？</p>
+<figure class="art" style="--width:81.03cqi"><img src="art/02-5.webp" width="850" height="616" alt="床に座ったお母さんがゲンに相談する。えんじ色のシャツを着た白いうさぎのゲンは、お母さんに顔を向けて聞いている。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span>その日は、抱っこで帰った。</p>
+</div>
+<a class="next" href="#scene-5" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-5" data-step="5" aria-label="6ページ"><div class="frame">
+<div class="heading">
+<p class="voice speech above" data-speaker="ゲン" style="--bw:12.50em;--left:0.0%;--anchor:50.0%;--dir:1" role="note" aria-label="ゲンの声。おりるのは大仕事。 いちばん下の段で 試してみようか。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 2 C82 2 99 12 99 49 C99 86 84 98 50 98 C17 98 1 88 1 50 C1 14 16 2 50 2 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 26" aria-hidden="true"><path d="M11 2 C11 10 7 17 4 23 Q22 16 31 2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" stroke-linejoin="round"/></svg>おりるのは大仕事。<br>いちばん下の段で<br>試してみようか。</p>
+<aside class="point" role="note"><b><span class="sr-only">ゲンの</span>ポイント 1</b>できそうな<br><strong>動きから始める</strong></aside></div>
+<figure class="art" style="--width:98.71cqi"><img src="art/02-6.webp" width="954" height="512" alt="子どもがお母さんと向かい合い、両足のつま先もお母さんのほうを向いている。右手は体より前で手すりを握り、左手をお母さんの手のひらに伸ばす。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span><span class="phrase">別の日。</span><span class="phrase">階段の下で待っていたら、</span><br>きみが手を伸ばしてきた。</p>
+</div>
+<a class="next" href="#scene-6" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-6" data-step="6" aria-label="7ページ"><div class="frame">
+<div class="heading">
+<p class="voice speech above" data-speaker="お母さん" style="--bw:10.17em;--left:0.0%;--anchor:42.0%;--dir:1" role="note" aria-label="お母さんの声。手、貸すね。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 2 C82 2 99 12 99 49 C99 86 84 98 50 98 C17 98 1 88 1 50 C1 14 16 2 50 2 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 26" aria-hidden="true"><path d="M11 2 C11 10 7 17 4 23 Q22 16 31 2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" stroke-linejoin="round"/></svg>手、貸すね。</p>
+<aside class="point" role="note"><b><span class="sr-only">ゲンの</span>ポイント 2</b>安心できる<br><strong>支えをつくる</strong></aside></div>
+<figure class="art" style="--width:98.71cqi"><img src="art/02-7.webp" width="954" height="510" alt="子どもは右手を手すりの低いほうへ移し、左手をお母さんの手のひらに重ねる。ひざを曲げ、片足を段の端まで進めている。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span><span class="phrase">きみの手を</span><span class="phrase">下から支えると、</span><br><span class="phrase">そっと、</span><span class="phrase">片足が前に出た。</span></p>
+</div>
+<a class="next" href="#scene-7" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-7" data-step="7" aria-label="8ページ"><div class="frame">
+<figure class="art" style="--width:88.58cqi"><img src="art/02-8.webp" width="750" height="544" alt="足元のアップ。段の上に残った足のひざが曲がり、もう片方の足先が下の床にそっと近づく。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span><span class="phrase">上の段に残した足で</span><span class="phrase">体を支えて、</span><br><span class="phrase">きみはゆっくり</span><span class="phrase">ひざを曲げた。</span></p>
+</div>
+<a class="next" href="#scene-8" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-8" data-step="8" aria-label="9ページ"><div class="frame">
+<div class="heading">
+<p class="voice speech above" data-speaker="お母さん" style="--bw:10.74em;--left:0.0%;--anchor:45.0%;--dir:1" role="note" aria-label="お母さんの声。両足、 そろったね。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 2 C82 2 99 12 99 49 C99 86 84 98 50 98 C17 98 1 88 1 50 C1 14 16 2 50 2 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 26" aria-hidden="true"><path d="M11 2 C11 10 7 17 4 23 Q22 16 31 2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" stroke-linejoin="round"/></svg>両足、<br>そろったね。</p>
+<aside class="point" role="note"><b><span class="sr-only">ゲンの</span>ポイント 3</b>できた動きを<br><strong>言葉にする</strong></aside></div>
+<figure class="art" style="--width:97.41cqi"><img src="art/02-9.webp" width="1630" height="879" alt="下の床に両足をそろえ、右手を手すりから離した子どもが、左手でお母さんとハイタッチ。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span>「あと一段」は、<br>大きな一歩だった。</p>
+</div>
+<a class="next" href="#afterword" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="afterword" data-step="9" aria-label="10ページ"><div class="frame">
+<div class="recap-top"><div><p class="kicker">ゲンのからだのヒント</p><h2>動くのが怖いときの<br><span>3つのコツ</span></h2></div>
+<figure class="art" style="--width:16.81cqi"><img src="art/02-10.webp" width="494" height="956" alt="片耳を立てた白いうさぎのゲンが、正面を向いて立っている。"></figure>
+</div><ol class="recap">
+<li><div><h3>できそうな<strong>動きから始める</strong></h3><p><span class="phrase">階段なら、</span><span class="phrase">いちばん下の一段から。</span><br><span class="phrase">またぐ遊びなら、</span><span class="phrase">床の線から。</span></p></div></li>
+<li><div><h3>安心できる<strong>支えをつくる</strong></h3><p>手すりと反対の手を、<br><span class="phrase">子どもの肩より</span><span class="phrase">低い位置で支える。</span></p></div></li>
+<li><div><h3>できた動きを<strong>言葉にする</strong></h3><p>「両足、そろったね」<br><span class="phrase">「線の向こうに</span><span class="phrase">片足が出たね」</span></p></div></li>
+</ol>
+<p class="credit"><span class="phrase">HugMap FAQ</span>・<wbr><span class="phrase">英国NHSの小児理学療法資料を参考に作成</span></p><a class="store" href="https://apps.apple.com/jp/app/hugmap/id6743437199">App StoreでHugMapを見る ↗</a>
+</div>
+</section>
+<footer class="editorial"><details><summary>怖くて足が出ないときは？</summary>
+<p>「今日はここまでにしようか」と、ひと休みしても大丈夫。お子さんが怖がるときは無理に進めず、安全な場所で落ち着けるようにしましょう。</p>
+<p>片足を下へ伸ばす間、上の段に残した足で体を支え、ひざを曲げながらゆっくり体を下げます。お子さんが試したいときは、大人がすぐ支えられるように階段の下側で向かい合いましょう。手を引き上げず、足元を一緒に見てください。支え方に迷う場合は、練習の前に小児の理学療法士などにご相談ください。</p>
+</details>
+<details><summary>このお話の参考資料</summary><p class="refs"><a href="https://withuai.com/faq/faq-c153.html">HugMap FAQ「階段の昇り降りが怖い」</a></p>
+<p class="refs"><a href="https://leedscommunityhealthcare.nhs.uk/our-services-a-z/physiotherapy-ican/stairs-advice-ican-physio/">Leeds Community Healthcare NHS Trust「Stairs advice (ICAN Physio)」</a></p>
+<p class="refs"><a href="https://leedscommunityhealthcare.nhs.uk/our-services-a-z/physiotherapy-ican/ican-physio-how-to-help-a-child-with-movement-difficulties/">Leeds Community Healthcare NHS Trust「How to help a child with movement difficulties」</a></p>
+<p class="refs">親子とゲンの会話、床の線を使った遊びの例はHugMapの創作です。個別の専門職監修は受けていません。</p></details>
+<a href="#cover">もういちど読む ↑</a></footer><nav class="story-nav" aria-label="ほかのお話"><a href="01.html" aria-label="前の話 第1話 今日も、わたしのひとりごと？">‹ 第1話</a><a href="./#ep02">もくじへ</a><a href="03.html" aria-label="次の話 第3話 靴下、はいたのにもう脱いでる。">第3話へ ›</a></nav></main>
+<script>const pages=[...document.querySelectorAll('[data-step]')];
+const count=document.querySelector('#count'),toggle=document.querySelector('#toggle');
+let active=0,settled=0,scheduled=false,settleTimer;
+function refresh(){
+  active=0;
+  pages.forEach((el,i)=>{if(el.getBoundingClientRect().top<=innerHeight*.48) active=i;});
+  count.textContent=String(active+1).padStart(2,'0')+' / '+pages.length;
+  scheduled=false;
+}
+function update(){
+  if(!scheduled){scheduled=true;requestAnimationFrame(refresh)}
+  clearTimeout(settleTimer);
+  settleTimer=setTimeout(()=>{refresh();settled=active;},180);
+}
+addEventListener('scroll',update,{passive:true});
+addEventListener('resize',update);
+addEventListener('load',()=>{
+  const focusPage=pages.find(p=>p.id===location.hash.slice(1));
+  if(focusPage)focusPage.scrollIntoView({behavior:'instant'});
+  refresh();settled=active;
+});
+toggle.addEventListener('click',()=>{
+  // Focus can scroll the viewport just before activation. Preserve the last
+  // settled page if at least a third of it is still in view.
+  refresh();
+  const r=pages[settled].getBoundingClientRect();
+  const overlap=Math.min(innerHeight,r.bottom)-Math.max(56,r.top);
+  const current=pages[overlap>=Math.min(innerHeight,r.height)/3 ? settled : active];
+  const inStory=current.getBoundingClientRect().bottom>56;
+  const large=document.body.classList.toggle('large');
+  toggle.setAttribute('aria-pressed',String(large));
+  toggle.querySelector('span').textContent=large?'文字をもどす':'文字を大きく';
+  if(inStory) current.scrollIntoView({behavior:'instant'});
+  refresh();settled=active;
+});
+</script></body></html>

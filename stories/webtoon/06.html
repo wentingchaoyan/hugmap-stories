@@ -1,0 +1,326 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fffcf7"><title>同じカレーなのに、どうして？ ｜ ルクと、くらしの中で。 第6話 ｜ HugMap Stories</title><style>:root{--cover-paper:#FCE4D0;--recap-paper:#FEF2E8}
+:root{--ink:#594337;--paper:#fffcf7;--orange:#c95228;--muted:#856d60;--column:680px;--bar:56px;color:var(--ink);background:#eeeae5;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body,h1,h2,figure,p{margin:0}
+.phrase{display:inline-block;max-width:100%;vertical-align:top;text-wrap:wrap}
+body{font-family:"Hiragino Maru Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;font-weight:500;line-break:strict}
+a,button{font:inherit;color:inherit}
+a{text-decoration-thickness:1px;text-underline-offset:.34em}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #eb8f50;outline-offset:4px}
+header,main{max-width:var(--column);margin:auto;background:var(--paper)}
+main{padding-top:var(--bar)}
+header{position:fixed;top:0;left:0;right:0;height:var(--bar);z-index:4;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(15px,5vw,42px);border-bottom:1px solid #ede5db;background:#fffcf7f5}
+.brand{text-decoration:none;font-weight:800;font-size:17px;letter-spacing:.02em}
+.brand span{font-weight:500;font-size:.8em}
+#count{font-size:12px;letter-spacing:.08em;color:var(--muted);font-variant-numeric:tabular-nums}
+button{background:none;border:0;cursor:pointer;font-size:12px;padding:10px 0}
+button b{color:var(--orange);font-size:1.25em;margin-right:6px}
+.panel{scroll-margin-top:var(--bar);padding:clamp(32px,6svh,64px) clamp(20px,6.8vw,76px) 60px;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;min-height:clamp(500px,calc(94svh - var(--bar)),830px);background:var(--paper)}
+.panel.quiet{background:#faf7f8}
+.frame{width:100%;max-width:482px;container-type:inline-size}
+h1,h2{letter-spacing:.02em;font-weight:650;line-height:1.47}
+h1{font-size:clamp(24px,8.6cqi,42px);line-height:1.38}
+h1 span{display:block;font-size:1.23em}
+h1 br{display:none}
+h2{font-size:clamp(22px,7cqi,31px)}
+h1 span,h2 span,.kicker{color:var(--orange)}
+.kicker{font-size:clamp(12px,3.6cqi,16px);letter-spacing:.08em;margin-bottom:18px}
+.lead,.beat{text-wrap:balance;line-height:1.7}
+.lead{margin-top:18px;font-size:clamp(17px,5.35cqi,24px)}
+.beat{margin-top:clamp(18px,5.5cqi,28px);font-size:clamp(16px,4.9cqi,22px);color:#674e41}
+/* The answer to the cover question carries the same weight as the handoff. */
+#scene-8 .beat{font-size:clamp(22px,6.9cqi,32px);line-height:1.5;font-weight:650;color:var(--ink)}
+.art{width:min(100%,var(--width));margin:0 auto;position:relative;isolation:isolate}
+.art img{display:block;height:auto;width:100%}
+.heading+.art,.lead+.art,h2+.art{margin-top:clamp(19px,6cqi,36px)}
+#cover,#afterword,.beat{text-align:center}
+#cover{background:var(--cover-paper);min-height:min(880px,calc(100svh - var(--bar)))}
+#cover .kicker{color:var(--muted)}
+#cover .art{margin-top:22px}
+.sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.next{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);color:#9b7963;padding:9px 23px;text-decoration:none;font-size:20px}
+.heading{display:grid;align-items:center;grid-template-columns:1fr auto;gap:8px}
+.heading h2{font-size:clamp(17px,6.45cqi,31px)}
+.point{text-align:center;font-size:clamp(14px,4.25cqi,20px);line-height:1.48;font-weight:600}
+.point b{display:flex;align-items:center;justify-content:center;gap:.18em;font-size:max(12px,.8em);letter-spacing:.03em;color:#bd4b23;margin-bottom:.36em}
+.point b::before{content:"";flex:none;width:2.84em;height:2.84em;background:center/contain no-repeat;margin-top:-.48em}
+.point strong{background:linear-gradient(transparent 70%,#ffe59e 70% 95%,transparent 95%);font-weight:inherit}
+.voice{position:relative;isolation:isolate;width:min(100%,var(--bw));margin-left:clamp(0px,var(--left),100% - min(100%,var(--bw)));font-weight:600;text-align:center;line-height:1.55;font-size:clamp(19px,6.25cqi,29px);padding:1em 1.45em;text-wrap:balance;--line:#ce8963;--fill:#fff}
+.voice svg{width:100%;height:100%;position:absolute;inset:0;overflow:visible;z-index:-1}
+.voice .tail{height:26px;width:42px;left:var(--anchor);top:calc(98% - 3px);transform:translateX(-50%) scaleX(var(--dir))}
+.voice.below .tail{top:auto;bottom:calc(98% - 3px);transform:translateX(-50%) scaleY(-1)}
+.voice.above{margin-bottom:clamp(16px,4cqi,21px)}
+.heading+.voice{margin-top:20px}
+.voice.below{margin-top:16px}
+.voice.thought{--fill:#fffcff;--line:#ab99b7;color:#675771;padding:1.35em 1.4em}
+.thought.above{margin-bottom:36px}
+.thought.below{margin-top:36px}
+.thought .tail{height:42px;top:97%}
+.thought.below .tail{bottom:97%}
+#scene-4 .voice{font-size:clamp(16px,5.42cqi,24px);width:100%;margin-inline:auto;padding:1.35em 1.14em}
+
+#afterword{background:var(--recap-paper);padding-bottom:40px}
+#afterword .beat{font-size:clamp(14px,4.32cqi,20px)}
+#afterword strong{display:block;margin-bottom:.5em}
+#afterword .art{margin-top:14px}
+#afterword .credit{font-size:13px;color:#795e4d;margin:26px auto 0}
+.store{display:inline-block;margin-top:25px;color:#a64321;font-size:15px}
+.editorial{line-height:1.95;padding:20px clamp(22px,7vw,78px) 56px;color:#6e594c;font-size:15px}
+.editorial p{margin:1em 0}
+.editorial summary{cursor:pointer;font-weight:600}
+.editorial details{border-bottom:1px solid #ebded3;padding-block:20px}
+.editorial ol{list-style:none;padding:0}
+.editorial li{margin:30px 0}
+.editorial h3{margin:0}
+.editorial li p{margin:.3em 0}
+.editorial .refs{font-size:13px}
+.editorial>a{display:inline-block;margin-top:28px}
+.large .panel .voice{width:100%}
+.large #scene-2 .tail,.large #scene-6 .tail{left:37%;transform:translateX(-50%)}
+
+.large #scene-7 .tail{left:16%}
+
+.large .panel .beat,.large .panel .lead{font-size:clamp(20px,5.95cqi,27px)}
+.large #scene-7 .thought,.large #scene-8 .beat{font-size:clamp(25px,7.65cqi,36px)}
+.large .point,.large .editorial{font-size:19px}
+.large .heading h2{font-size:26px}
+.large h2{font-size:clamp(26px,7.6cqi,36px)}
+
+@media(max-width:355px){.panel{padding-inline:16px}.brand{font-size:15px}button b{display:none}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+@media print{header,.next,.store,.editorial{display:none}.panel{break-inside:avoid;break-after:page}}
+/* Keep the illustration's soft edges inside the reading column. */
+.panel{overflow:clip;min-height:clamp(480px,calc(82svh - var(--bar)),790px)}
+.art{width:min(100%,calc(var(--width) * 1.07))}
+#cover .art{margin-top:26px}
+.voice.thought{padding-inline:1.28em;font-size:clamp(17px,5.55cqi,25px)}
+#scene-7 .thought{font-size:clamp(22px,6.9cqi,31px)}
+.large .panel .voice{font-size:clamp(22px,6.85cqi,32px);padding:1.32em 1.08em;margin-inline:auto}
+.large .panel .voice.thought{padding:1.55em 1.2em}
+.large #scene-4 .voice{font-size:clamp(20px,6.1cqi,28px);line-height:1.65;padding:1.65em 1.2em}
+html{overflow-anchor:none}
+.large .heading{grid-template-columns:1fr auto}
+@container (max-width:390px){
+ .large .heading h2{font-size:clamp(19px,6.65cqi,25px)}
+ .large .point{font-size:clamp(15px,4.8cqi,18px)}
+}
+@container (max-width:279px){.large .heading{grid-template-columns:1fr}}
+#scene-5 .heading .tail{left:96%;top:35%;transform:translate(-26%,-50%) rotate(-90deg) scaleX(-1);width:2.1em;height:1.3em}
+/* Pair each tip with its spoken example. */
+:is(#scene-5,#scene-6,#scene-8) .heading{grid-template-columns:minmax(0,1fr) auto;gap:4cqi}
+.heading .voice.above{margin:0;width:100%;font-size:clamp(17px,5.75cqi,27px);padding:1em .7em}
+#scene-5 .heading .above{font-size:clamp(16px,5.5cqi,25px);padding:1.08em .7em}
+#scene-6 .heading .above{font-size:clamp(17px,5.93cqi,29px)}
+:is(#scene-5,#scene-6,#scene-8) .heading+.art{margin-top:30px}
+:is(#scene-5,#scene-6,#scene-8) .point{margin-inline:1cqi}
+.large :is(#scene-5,#scene-6,#scene-8) .heading .above{font-size:clamp(21px,6.2cqi,30px);padding:1em .68em}
+@container (max-width:405px){
+ .large :is(#scene-5,#scene-6,#scene-8) .heading{grid-template-columns:1fr;gap:16px}
+ .large :is(#scene-5,#scene-6,#scene-8) .point{grid-row:1;justify-self:end}
+ .large :is(#scene-6,#scene-8) .above .tail{left:34%}
+ .large #scene-5 .heading{gap:28px}
+ .large #scene-5 .heading .tail{left:70%;top:2%;transform:translate(-50%,-89%) scale(-1,-1)}
+}
+.recap-top{display:flex;align-items:center;justify-content:space-between;text-align:left}
+#afterword .recap-top .art{width:19cqi;margin:0 3cqi 0 0}
+#afterword .kicker{margin-bottom:9px}
+#afterword h2{line-height:1.36}
+#afterword h2 span{font-size:1.25em}
+.recap{margin:clamp(18px,6cqi,32px) 0 0;padding:0;list-style:decimal;list-style-position:outside;text-align:left}
+.recap li{margin:0 0 clamp(18px,6cqi,34px) 1.3em;padding-left:.22em;font-size:clamp(17px,5.65cqi,26px)}
+.recap li::marker{color:var(--orange);font-weight:700}
+.recap h3{font-size:inherit;line-height:1.6;font-weight:650;margin:0 0 6px;text-wrap:balance}
+#afterword .recap strong{display:inline;font-weight:inherit;background:linear-gradient(transparent 71%,#ffe59e 71% 96%,transparent 96%);white-space:nowrap}
+.recap p{color:#674e41;font-size:clamp(15px,4.95cqi,21px);line-height:1.66;letter-spacing:0;text-wrap:balance}
+.large .recap li{font-size:clamp(21px,6.35cqi,29px)}
+.large .recap p{font-size:clamp(19px,5.6cqi,25px)}
+#afterword .credit{margin-top:0}
+@container (max-width:319px){
+ .recap li{margin-left:1.14em;padding-left:.1em}
+ .recap p{letter-spacing:-.015em}
+ #scene-5 .heading .above{padding-inline:.55em}
+ .large .voice.thought{padding-inline:1em}
+}
+
+#afterword h2{font-size:clamp(21px,6.95cqi,31px)}
+.large #afterword h2{font-size:clamp(23px,7.6cqi,35px)}
+#scene-7 .thought{margin-inline:auto}
+#scene-5 .heading .tail{top:36%}
+@container(max-width:405px){.large #scene-5 .heading .tail{top:2%}}
+@container(max-width:320px){.large #scene-7 .thought{font-size:23px;padding-inline:.95em}}
+#afterword .recap-top .art{flex:0 0 18cqi}
+#afterword h2{font-size:clamp(17px,6.2cqi,29px);letter-spacing:0}
+.large #afterword h2{font-size:clamp(18px,6.45cqi,31px)}
+#afterword h2 span{font-size:1.35em}
+#afterword .recap h3{letter-spacing:0}
+#afterword .recap p{font-size:clamp(14px,4.64cqi,21px);letter-spacing:-.015em}
+.large #afterword .recap p{font-size:clamp(17px,5.55cqi,25px)}
+:is(#scene-1,#scene-7) .beat{font-size:clamp(16px,5.35cqi,25px);margin-top:32px}
+#scene-7 .thought{font-size:clamp(18px,5.9cqi,27px)}
+.large #scene-7 .thought{font-size:clamp(19px,6.45cqi,31px)}
+#scene-8 .heading .above .tail{left:63%}
+@container(max-width:405px){.large #scene-8 .heading .above .tail{left:39%}}
+.editorial .refs a{overflow-wrap:anywhere}
+
+/* Mother's face is in the left third. Anchor to the picture rather than the line length. */
+:is(#scene-1,#scene-2,#scene-3) .voice.above{margin-inline:0 auto;margin-bottom:26px}
+:is(#scene-1,#scene-2,#scene-3,#scene-4,#scene-6,#scene-8) .voice.above .tail{left:calc(28cqi + 13px);transform:translateX(-50%)}
+#scene-3 .voice.above{margin-bottom:43px}
+#scene-4 .voice.above .tail{left:calc(32cqi + 12px)}
+:is(#scene-6,#scene-8) .heading .voice.above .tail{left:calc(30cqi + 11px);transform:translateX(-50%)}
+#scene-7 .voice.below{width:100%;margin:48px 0 0}
+#scene-7 .voice.below .tail{left:31cqi}
+#scene-5 .heading+.art{margin-top:20px}
+#scene-5 .heading .above{padding-inline:.55em;font-size:clamp(15px,5.25cqi,24px)}
+#scene-5 .point{white-space:nowrap}
+@container (max-width:405px){
+ .large #scene-5 .heading .point{position:relative;width:48cqi}
+ .large #scene-5 .heading .point b::before{position:absolute;bottom:0;left:-51px;width:48px;height:48px}
+ .large #scene-5 .heading .tail{left:calc(51cqi - 39px)}
+}
+#afterword .aside-note{font-size:clamp(14px,4.4cqi,19px);margin:1.3em 0 .9em;line-height:1.65;text-wrap:balance}
+.large #afterword .aside-note{font-size:clamp(18px,5.5cqi,24px)}
+
+#scene-4 .voice.above .tail{left:calc(24cqi + 11px)}
+#scene-3 .voice.above .tail{left:23cqi}
+#scene-8 .heading .voice.above .tail{left:24cqi}
+#scene-8 .heading+.art{margin-top:47px}
+#scene-6 .heading .voice.above .tail{left:calc(25cqi + 12px)}
+#scene-5 .heading+.art{margin:clamp(32px,10cqi,52px) auto}
+#scene-8 .heading .voice.thought{padding:1.32em .86em}
+#scene-8 .heading .thought .tail{height:42px;top:97%}
+#scene-1 .art{margin-top:8px}
+.large #scene-4 .voice{padding-inline:.94em;font-size:clamp(19px,6cqi,28px)}
+.large :is(#scene-1,#scene-7) .beat{font-size:clamp(19px,6.05cqi,28px);line-height:1.68}
+.large #scene-4 .voice{padding-block:1.8em}
+
+.point b::before{background-image:url("art/06-0.webp")}</style><style>
+.story-nav{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:26px 6% max(42px,env(safe-area-inset-bottom));border-top:1px solid #eadfd5}
+.story-nav a{display:inline-flex;align-items:center;min-height:46px;font-size:16px;font-weight:700;text-decoration:none;color:#844123}
+.story-nav a:last-child{background:var(--cover-paper);border-radius:18px;padding:0 14px}
+.story-nav a:hover{text-decoration:underline}
+.large .story-nav a{font-size:19px}
+</style></head><body><header><a class="brand" href="./#ep06">‹ もくじ</a><span id="count">01 / 10</span><button id="toggle" aria-pressed="false"><b aria-hidden="true">あ</b><span>文字を大きく</span></button></header><main>
+<section class="panel" id="cover" data-step="0" aria-label="1ページ"><div class="frame">
+<p class="kicker">ルクと、くらしの中で。　第6話</p><h1>同じカレーなのに、<br><span>どうして？</span></h1>
+<p class="lead">別のお皿なら食べるのに、<br><span class="phrase">ごはんにかけると、</span><span class="phrase">ぷいっ。</span></p>
+<figure class="art" style="--width:91.16cqi"><img src="art/06-1.webp" width="925" height="575" alt="ごはんにカレーをかけたひと皿と黄色いスプーン。その隣に、丸めがねと黄色いスカーフのリス、ルクが立っている。"></figure>
+</div>
+<a class="next" href="#scene-1" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-1" data-step="1" aria-label="2ページ"><div class="frame">
+<figure class="art" style="--width:85.99cqi"><img src="art/06-2.webp" width="645" height="449" alt="白いごはんに、にんじんとじゃがいもが入ったカレーがかかっている。緑のふちのお皿に、黄色いスプーンを添えて。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span>今夜はカレー。<br><span class="phrase">お皿が一枚で済むのは、</span><span class="phrase">助かる。</span></p>
+</div>
+<a class="next" href="#scene-2" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-2" data-step="2" aria-label="3ページ"><div class="frame">
+<p class="voice speech above" data-speaker="お母さん" style="--bw:10.50em;--left:0.0%;--anchor:49.0%;--dir:1" role="note" aria-label="お母さんの声。はい、どうぞ。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 2 C82 2 99 12 99 49 C99 86 84 98 50 98 C17 98 1 88 1 50 C1 14 16 2 50 2 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 26" aria-hidden="true"><path d="M11 2 C11 10 7 17 4 23 Q22 16 31 2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" stroke-linejoin="round"/></svg>はい、どうぞ。</p>
+<figure class="art" style="--width:100.65cqi"><img src="art/06-3.webp" width="1000" height="515" alt="左のお母さんが子どもの前にひと皿のカレーライスを置く。右の子どもは右手でスプーンを持ち、お皿を見下ろしている。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span>スプーンを持ったまま、<br>きみの手が止まった。</p>
+</div>
+<a class="next" href="#scene-3" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel quiet" id="scene-3" data-step="3" aria-label="4ページ"><div class="frame">
+<p class="voice thought above" data-speaker="お母さん" style="--bw:12.92em;--left:0.0%;--anchor:39.0%;--dir:1" role="note" aria-label="お母さんの心の声。あれ？ この前は 食べてたのに。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M23 11 C30 0 41 0 49 6 C58 -1 72 1 77 11 C88 7 96 18 95 32 C102 42 100 60 94 66 C95 81 86 92 77 89 C70 100 57 101 49 94 C39 101 26 98 21 89 C12 91 4 80 6 65 C-1 58 0 40 5 34 C3 18 13 6 23 11 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 42" aria-hidden="true"><circle cx="27" cy="9" r="6" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/><circle cx="18" cy="24" r="4.2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/><circle cx="14" cy="36" r="2.5" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/></svg>あれ？ この前は<br>食べてたのに。</p>
+<figure class="art" style="--width:100.86cqi"><img src="art/06-4.webp" width="1000" height="499" alt="スプーンはお皿の横。子どもは顔をそむけ、お母さんは頬に手を当てている。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span>代わりに何を出そう。<br><span class="phrase">冷蔵庫の中を</span><span class="phrase">思い浮かべた。</span></p>
+</div>
+<a class="next" href="#scene-4" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-4" data-step="4" aria-label="5ページ"><div class="frame">
+<p class="voice speech above" data-speaker="お母さん" style="--bw:18.64em;--left:0.0%;--anchor:32.0%;--dir:1" role="note" aria-label="お母さんの声。ねえ、ルク。 同じカレーでも、食べたり 食べなかったり。どうして？"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 2 C82 2 99 12 99 49 C99 86 84 98 50 98 C17 98 1 88 1 50 C1 14 16 2 50 2 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 26" aria-hidden="true"><path d="M11 2 C11 10 7 17 4 23 Q22 16 31 2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" stroke-linejoin="round"/></svg>ねえ、ルク。<br><span class="phrase">同じカレーでも、</span><span class="phrase">食べたり</span><br><span class="phrase">食べなかったり。</span><span class="phrase">どうして？</span></p>
+<figure class="art" style="--width:89.22cqi"><img src="art/06-5.webp" width="955" height="661" alt="左のお母さんが手を開いて相談する。右のルクはお母さんのほうを向き、両手をひざに置いて聞いている。"></figure>
+</div>
+<a class="next" href="#scene-5" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-5" data-step="5" aria-label="6ページ"><div class="frame">
+<div class="heading">
+<p class="voice speech above" data-speaker="ルク" style="--bw:12.08em;--left:0.0%;--anchor:50.0%;--dir:1" role="note" aria-label="ルクの声。混ざったときの 見た目や食感が 苦手なのかも。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 2 C82 2 99 12 99 49 C99 86 84 98 50 98 C17 98 1 88 1 50 C1 14 16 2 50 2 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 26" aria-hidden="true"><path d="M11 2 C11 10 7 17 4 23 Q22 16 31 2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" stroke-linejoin="round"/></svg>混ざったときの<br>見た目や食感が<br>苦手なのかも。</p>
+<aside class="point" role="note"><b><span class="sr-only">ルクの</span>ポイント 1</b>食べた日と<br><strong>比べてみる</strong></aside></div>
+<figure class="art" style="--width:100.22cqi"><img src="art/06-6.webp" width="1200" height="434" alt="左はごはんにカレーをかけたひと皿。右はカレーとごはんを別々に盛ったふた皿。右上のルクが話しかける。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span>そうだ。食べた日は、<br>お皿を分けてたんだ。</p>
+</div>
+<a class="next" href="#scene-6" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-6" data-step="6" aria-label="7ページ"><div class="frame">
+<div class="heading">
+<p class="voice speech above" data-speaker="お母さん" style="--bw:11.72em;--left:0.0%;--anchor:48.0%;--dir:1" role="note" aria-label="お母さんの声。どっちから 食べてもいいよ。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 2 C82 2 99 12 99 49 C99 86 84 98 50 98 C17 98 1 88 1 50 C1 14 16 2 50 2 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 26" aria-hidden="true"><path d="M11 2 C11 10 7 17 4 23 Q22 16 31 2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" stroke-linejoin="round"/></svg>どっちから<br>食べてもいいよ。</p>
+<aside class="point" role="note"><b><span class="sr-only">ルクの</span>ポイント 2</b>出し方を<br><strong>一つ変える</strong></aside></div>
+<figure class="art" style="--width:100.86cqi"><img src="art/06-7.webp" width="1000" height="536" alt="白いごはんのお皿の左に、お母さんがカレーだけを盛ったお皿を置く。子どもは両手をテーブルに置き、ふた皿を見ている。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span>次のカレーの日。<br><span class="phrase">変えたのは、</span><span class="phrase">盛りつけだけ。</span></p>
+</div>
+<a class="next" href="#scene-7" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="scene-7" data-step="7" aria-label="8ページ"><div class="frame">
+<figure class="art" style="--width:102.59cqi"><img src="art/06-8.webp" width="1000" height="476" alt="お母さんは手を自分の前に戻して見守る。子どもは右手でスプーンを持ち、カレーのお皿にそっと入れる。左手はごはんのお皿のふちにある。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span><span class="phrase">「ひと口だけ」って</span><span class="phrase">言いかけて、</span><br><span class="phrase">わたしは少し</span><span class="phrase">待ってみた。</span></p>
+</div>
+<a class="next" href="#scene-8" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel quiet" id="scene-8" data-step="8" aria-label="9ページ"><div class="frame">
+<div class="heading">
+<p class="voice thought above" data-speaker="お母さん" style="--bw:11.36em;--left:0.0%;--anchor:46.0%;--dir:1" role="note" aria-label="お母さんの心の声。あ、食べた。"><svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M23 11 C30 0 41 0 49 6 C58 -1 72 1 77 11 C88 7 96 18 95 32 C102 42 100 60 94 66 C95 81 86 92 77 89 C70 100 57 101 49 94 C39 101 26 98 21 89 C12 91 4 80 6 65 C-1 58 0 40 5 34 C3 18 13 6 23 11 Z" fill="var(--fill)" stroke="var(--line)" stroke-width="1.55" vector-effect="non-scaling-stroke"/></svg><svg class="tail" viewBox="0 0 42 42" aria-hidden="true"><circle cx="27" cy="9" r="6" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/><circle cx="18" cy="24" r="4.2" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/><circle cx="14" cy="36" r="2.5" fill="var(--fill)" stroke="var(--line)" stroke-width="1.4"/></svg>あ、食べた。</p>
+<aside class="point" role="note"><b><span class="sr-only">ルクの</span>ポイント 3</b>急かさずに<br><strong>待つ</strong></aside></div>
+<figure class="art" style="--width:100.86cqi"><img src="art/06-9.webp" width="1000" height="505" alt="お母さんが見守る中、子どもが右手のスプーンでカレーを口に運んだ。ごはんは別のお皿に残っている。"></figure>
+<p class="beat" data-narrator="お母さん"><span class="sr-only">お母さんの語り。</span>お皿は一枚増えたけど、<br><span class="phrase">気持ちは少し、</span><span class="phrase">軽くなった。</span></p>
+</div>
+<a class="next" href="#afterword" aria-label="次のページへ">↓</a>
+</section>
+<section class="panel" id="afterword" data-step="9" aria-label="10ページ"><div class="frame">
+<div class="recap-top"><div><p class="kicker">ルクのヒント</p><h2>食べやすい出し方を探す<br><span>3つのコツ</span></h2></div>
+<figure class="art" style="--width:22.84cqi"><img src="art/06-10.webp" width="707" height="927" alt="丸めがねと黄色いスカーフをつけたルクが、正面を向いてにっこりしている。"></figure>
+</div><ol class="recap">
+<li><div><h3>食べた日と<strong>比べてみる</strong></h3><p><span class="phrase">同じ料理でも、</span><span class="phrase">見た目や食感に</span><br><span class="phrase">違いがなかったか</span><span class="phrase">思い出す。</span></p></div></li>
+<li><div><h3>出し方を<strong>一つ変える</strong></h3><p><span class="phrase">カレーとごはんは</span><span class="phrase">別のお皿に。</span><br><span class="phrase">サンドイッチなら、</span><span class="phrase">パンと具を別々に。</span></p></div></li>
+<li><div><h3>急かさずに<strong>待つ</strong></h3><p><span class="phrase">「ひと口だけ」と言う前に、</span><span class="phrase">ひと呼吸。</span><br><span class="phrase">食べるかどうかは、</span><span class="phrase">子どもに任せる。</span></p></div></li>
+</ol><p class="aside-note"><span class="phrase">食べやすい形は、</span><span class="phrase">ひとりひとり違っていい。</span></p>
+<p class="credit"><span class="phrase">HugMap FAQ</span>・<wbr><span class="phrase">英国NHSの資料を参考に作成</span></p><a class="store" href="https://apps.apple.com/jp/app/hugmap/id6743437199">App StoreでHugMapを見る ↗</a>
+</div>
+</section>
+<footer class="editorial"><details><summary>給食のこと、園の先生にどう伝える？</summary>
+<p>「家では、カレーをごはんにかけると手が止まります。別々のお皿にした日は、自分でカレーをすくって食べました。給食のときはどうですか？　もしできそうなら、園でも分けて出していただけますか？」</p>
+<p>家で試した出し方と、そのときの様子をひと言ずつ。園での様子も聞いて、一緒にできそうなことを探してみてください。</p></details>
+<details><summary>ルクへの相談例</summary><p>「家ではカレーとごはんを別々に出すと食べます。給食でも試してもらうには、先生にどう伝えたらいいですか？」</p></details>
+<details><summary>このお話の参考資料</summary>
+<p class="refs"><a href="https://withuai.com/faq/faq-f005.html">HugMap FAQ「偏食が激しい。これってわがまま？」</a></p>
+<p class="refs"><a href="https://www.hdft.nhs.uk/wp-content/uploads/2024/09/Advice-for-hesitant-anxious-and-limited-eaters.pdf#page=2">Harrogate and District NHS Foundation Trust「Advice for Anxious and Hesitant Eaters and Children with Limited Diets」2ページ</a></p>
+<p class="refs"><a href="https://www.bedslutonchildrenshealth.nhs.uk/services/bedfordshire-and-luton-childrens-occupational-therapy-service/helping-your-child-with-sensitivities/strategies-to-help-sensitive-children-eat/">Bedfordshire and Luton Children’s Occupational Therapy Service「Strategies to help sensitive children eat」</a></p>
+<p class="refs">お皿を分けるのは一例です。体重の増え方や食べられるものの少なさが心配なときは、かかりつけの小児科にご相談ください。親子とルクのやりとりは創作で、専門職による本話の個別監修は受けていません。</p></details>
+<a href="#cover">もういちど読む ↑</a></footer><nav class="story-nav" aria-label="ほかのお話"><a href="05.html" aria-label="前の話 第5話 急に泣き出す前に、サインはある？">‹ 第5話</a><a href="./#ep06">もくじへ</a><a href="07.html" aria-label="次の話 第7話 園での「並んでね」届いてるかな？">第7話へ ›</a></nav></main>
+<script>const pages=[...document.querySelectorAll('[data-step]')];
+const count=document.querySelector('#count'),toggle=document.querySelector('#toggle');
+let active=0,settled=0,scheduled=false,settleTimer;
+function refresh(){
+  active=0;
+  pages.forEach((el,i)=>{if(el.getBoundingClientRect().top<=innerHeight*.48) active=i;});
+  count.textContent=String(active+1).padStart(2,'0')+' / '+pages.length;
+  scheduled=false;
+}
+function update(){
+  if(!scheduled){scheduled=true;requestAnimationFrame(refresh)}
+  clearTimeout(settleTimer);
+  settleTimer=setTimeout(()=>{refresh();settled=active;},180);
+}
+addEventListener('scroll',update,{passive:true});
+addEventListener('resize',update);
+addEventListener('load',()=>{
+  const focusPage=pages.find(p=>p.id===location.hash.slice(1));
+  if(focusPage)focusPage.scrollIntoView({behavior:'instant'});
+  refresh();settled=active;
+});
+toggle.addEventListener('click',()=>{
+  // Focus can scroll the viewport just before activation. Preserve the last
+  // settled page if at least a third of it is still in view.
+  refresh();
+  const r=pages[settled].getBoundingClientRect();
+  const overlap=Math.min(innerHeight,r.bottom)-Math.max(56,r.top);
+  const current=pages[overlap>=Math.min(innerHeight,r.height)/3 ? settled : active];
+  const inStory=current.getBoundingClientRect().bottom>56;
+  const large=document.body.classList.toggle('large');
+  toggle.setAttribute('aria-pressed',String(large));
+  toggle.querySelector('span').textContent=large?'文字をもどす':'文字を大きく';
+  if(inStory) current.scrollIntoView({behavior:'instant'});
+  refresh();settled=active;
+});
+</script></body></html>
