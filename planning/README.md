@@ -161,6 +161,7 @@
 | シリーズの代表作を選びたい | `series-values-story-shortlist.md` | `world-and-character-guide.md` |
 | 一冊の台本を書きたい | `story-narrative-guide.md` | `stories/<story-slug>/script.md` |
 | HTML絵本を作りたい | `story-design-principles.md` | 既存作品の`index.html` |
+| TikTok・Reelsの動画を作りたい | [ショート動画制作ガイド](short-video-guide.md) | [投稿実績と次の検証](short-video-learnings.md)、[声と決め台詞](character-expression-guide.md) |
 | 専門情報を確認したい | `content-sync.md` | `withu`側の正本 |
 | 未決事項を相談したい | `open-decisions.md` | 関係する正本 |
 | キャラクターの国際名を考えたい | `character-naming-strategy.md` | `open-decisions.md`、`world-and-character-guide.md` |
@@ -198,6 +199,8 @@ story-design-principles.md
 | 目、眉、口などの描画方法 | `character-facial-expression-reference.md` |
 | 視点、EAT、三幕、読後変化 | `story-narrative-guide.md` |
 | レイアウト、色の役割、アニメーション | `story-design-principles.md` |
+| 縦型動画の冒頭、秒割り、音声と字幕、公開前の確認 | [short-video-guide.md](short-video-guide.md) |
+| ショート動画の実測値、改善仮説と検証結果 | [short-video-learnings.md](short-video-learnings.md) |
 | 実話や一冊だけの展開 | 作品別 `script.md` |
 | 次に作る作品と優先順位 | `story-backlog.md` |
 | 会議で出た未決定の提案 | `open-decisions.md` |
